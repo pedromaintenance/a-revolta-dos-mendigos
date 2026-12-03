@@ -272,3 +272,7 @@ A cena integrada `phaser-battle.js` tem agora **HUD Phaser interativo** de 420×
 **Critérios de aceite para testar no Pages:** personagens visíveis, sem flutuar longe de suas sombras; roster do topo legível e selecionável; PV alterado no topo e na barra do personagem após golpes; sem sobreposição de personagens e ações com 1–4 unidades; sobrevivência da cena a vários turnos.
 
 **QA:** commit e sintaxe JS verificados; ainda falta teste visual em Chrome desktop/Android e confirmação de atualização do Pages. O Phaser e os sprites Kenney continuam carregados de domínios externos e o modo Phaser offline não é garantido.
+
+## Recursos adicionais de desenvolvimento — avaliação transversal (03/12/2026)
+
+Consultar o [catálogo de bibliotecas, ferramentas e assets](additional-dev-resources.md) no planejamento de novos ciclos. Considerar as prioridades específicas deste projeto e registrar a decisão de adoção, adiamento ou rejeição com justificativa. Prototipar isoladamente, validar licença, compatibilidade, desempenho, acessibilidade, PWA offline e regressões antes de integração. Este registro não altera a ordem dos marcos vigentes, não autoriza migração de engine e não representa dependências instaladas.
