@@ -584,3 +584,6 @@ O núcleo `tactical-core.js` foi avaliado em JavaScript em cinco verificações:
 - **Aceite no Pages:** selecionar Poses pixeladas: Coto, Íria, Silas; observar preparação, golpe e reação corporal; depois testar Habilidades: oito heróis e Golpe final / derrota.
 - **Próximo marco:** spritesheets autorais dos oito heróis, testes de acessibilidade/mobile e posterior integração planejada da grade tática ao combate canônico.
 
+## Recursos adicionais de desenvolvimento — avaliação transversal (03/12/2026)
+
+Consultar o [catálogo de bibliotecas, ferramentas e assets](additional-dev-resources.md) no planejamento de novos ciclos. Considerar as prioridades específicas deste projeto e registrar a decisão de adoção, adiamento ou rejeição com justificativa. Prototipar isoladamente, validar licença, compatibilidade, desempenho, acessibilidade, PWA offline e regressões antes de integração. Este registro não altera a ordem dos marcos vigentes, não autoriza migração de engine e não representa dependências instaladas.
